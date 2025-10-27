@@ -1,2 +1,2 @@
 # Demo
-Demo repo for learning git commands
+Demo repo for learning git commands.
